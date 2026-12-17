@@ -1,0 +1,192 @@
+{
+  "jobs": {
+    "Data Scientist": [
+      {
+        "title": "Data Scientist Intern",
+        "company": "Tech Innovations Inc.",
+        "location": "San Francisco, CA",
+        "description": "Join our data science team to work on cutting-edge machine learning projects. You'll help analyze complex datasets and build predictive models.",
+        "skills": ["Python", "Machine Learning", "Statistics", "SQL", "Data Visualization"],
+        "apply_link": "https://linkedin.com/jobs/view/data-scientist-intern"
+      },
+      {
+        "title": "Junior Data Scientist",
+        "company": "Analytics Pro",
+        "location": "Remote",
+        "description": "We're looking for a passionate data scientist to help us extract insights from large datasets and build ML models for business solutions.",
+        "skills": ["Python", "Machine Learning", "Deep Learning", "Pandas", "NumPy"],
+        "apply_link": "https://indeed.com/jobs?q=junior-data-scientist"
+      },
+      {
+        "title": "Data Scientist - Healthcare",
+        "company": "HealthTech Solutions",
+        "location": "Boston, MA",
+        "description": "Apply data science techniques to healthcare data to improve patient outcomes and optimize treatment plans.",
+        "skills": ["Python", "Machine Learning", "Healthcare Analytics", "Statistics", "R"],
+        "apply_link": "https://glassdoor.com/job-listing/healthcare-data-scientist"
+      },
+      {
+        "title": "Entry-Level Data Scientist",
+        "company": "Finance Corp",
+        "location": "New York, NY",
+        "description": "Join our financial analytics team to develop models for risk assessment, fraud detection, and market analysis.",
+        "skills": ["Python", "Machine Learning", "SQL", "Finance", "Statistics"],
+        "apply_link": "https://monster.com/job-search/financial-data-scientist"
+      }
+    ],
+    "Machine Learning Engineer": [
+      {
+        "title": "ML Engineer Intern",
+        "company": "AI Systems Lab",
+        "location": "Seattle, WA",
+        "description": "Design and implement machine learning systems at scale. Work on production ML pipelines and model deployment.",
+        "skills": ["Python", "Machine Learning", "TensorFlow", "PyTorch", "MLOps"],
+        "apply_link": "https://angel.co/jobs/ml-engineer-intern"
+      },
+      {
+        "title": "Junior ML Engineer",
+        "company": "CloudTech Solutions",
+        "location": "Remote",
+        "description": "Build and deploy machine learning models for cloud-based applications. Focus on scalability and performance.",
+        "skills": ["Python", "Machine Learning", "AWS", "Docker", "Kubernetes"],
+        "apply_link": "https://hired.com/jobs/junior-ml-engineer"
+      },
+      {
+        "title": "ML Engineer - Computer Vision",
+        "company": "Vision AI Corp",
+        "location": "San Jose, CA",
+        "description": "Develop computer vision models for image recognition, object detection, and video analysis applications.",
+        "skills": ["Python", "Computer Vision", "Deep Learning", "OpenCV", "TensorFlow"],
+        "apply_link": "https://kaggle.com/jobs/computer-vision-engineer"
+      },
+      {
+        "title": "ML Engineer - NLP",
+        "company": "LanguageTech Inc.",
+        "location": "Remote",
+        "description": "Build natural language processing models for text analysis, sentiment analysis, and language translation.",
+        "skills": ["Python", "NLP", "Deep Learning", "Transformers", "BERT"],
+        "apply_link": "https://huggingface.co/jobs/nlp-engineer"
+      }
+    ],
+    "Data Analyst": [
+      {
+        "title": "Data Analyst Intern",
+        "company": "Business Insights Co.",
+        "location": "Chicago, IL",
+        "description": "Analyze business data to provide actionable insights. Create reports and dashboards for stakeholders.",
+        "skills": ["SQL", "Excel", "Tableau", "Data Visualization", "Statistics"],
+        "apply_link": "https://indeed.com/jobs?q=data-analyst-intern"
+      },
+      {
+        "title": "Junior Data Analyst",
+        "company": "Retail Analytics",
+        "location": "Remote",
+        "description": "Help retail businesses make data-driven decisions through analysis of sales, customer, and market data.",
+        "skills": ["SQL", "Python", "Power BI", "Statistics", "Business Analysis"],
+        "apply_link": "https://glassdoor.com/job-listing/junior-data-analyst"
+      },
+      {
+        "title": "Data Analyst - Marketing",
+        "company": "Digital Marketing Pro",
+        "location": "Los Angeles, CA",
+        "description": "Analyze marketing campaign data to optimize performance and ROI. Create visualizations for marketing teams.",
+        "skills": ["SQL", "Google Analytics", "Tableau", "Marketing Analytics", "Python"],
+        "apply_link": "https://monster.com/jobs/marketing-data-analyst"
+      },
+      {
+        "title": "Financial Data Analyst",
+        "company": "Investment Bank Ltd.",
+        "location": "New York, NY",
+        "description": "Analyze financial data to support investment decisions and risk assessment for banking clients.",
+        "skills": ["SQL", "Excel", "Financial Analysis", "Python", "Statistics"],
+        "apply_link": "https://linkedin.com/jobs/view/financial-data-analyst"
+      }
+    ],
+    "Software Developer": [
+      {
+        "title": "Software Developer Intern",
+        "company": "Tech Startup Hub",
+        "location": "Austin, TX",
+        "description": "Join our development team to build innovative software solutions. Work on full-stack applications and APIs.",
+        "skills": ["JavaScript", "React", "Node.js", "Python", "Git"],
+        "apply_link": "https://angel.co/jobs/software-developer-intern"
+      },
+      {
+        "title": "Junior Software Developer",
+        "company": "Enterprise Solutions",
+        "location": "Remote",
+        "description": "Develop and maintain enterprise software applications. Collaborate with senior developers on complex projects.",
+        "skills": ["Java", "Spring Boot", "SQL", "JavaScript", "Agile"],
+        "apply_link": "https://careers.google.com/apply-junior-dev"
+      },
+      {
+        "title": "Frontend Developer",
+        "company": "Web Design Studio",
+        "location": "Portland, OR",
+        "description": "Create beautiful and responsive user interfaces using modern frontend technologies and design systems.",
+        "skills": ["React", "TypeScript", "CSS", "HTML", "UI/UX"],
+        "apply_link": "https://careers.google.com/apply-frontend-dev"
+      },
+      {
+        "title": "Backend Developer",
+        "company": "API Company",
+        "location": "San Francisco, CA",
+        "description": "Build robust backend systems and APIs. Work with databases, microservices, and cloud infrastructure.",
+        "skills": ["Python", "Django", "PostgreSQL", "REST APIs", "AWS"],
+        "apply_link": "https://careers.google.com/apply-backend-dev"
+      }
+    ],
+    "Product Manager": [
+      {
+        "title": "Product Manager Intern",
+        "company": "Innovation Labs",
+        "location": "Seattle, WA",
+        "description": "Learn product management by working with cross-functional teams to develop and launch new products.",
+        "skills": ["Product Strategy", "User Research", "Agile", "Data Analysis", "Communication"],
+        "apply_link": "https://careers.google.com/apply-pm-intern"
+      },
+      {
+        "title": "Associate Product Manager",
+        "company": "Tech Solutions Inc.",
+        "location": "Remote",
+        "description": "Drive product development from conception to launch. Work with engineering, design, and marketing teams.",
+        "skills": ["Product Management", "User Experience", "Analytics", "Strategy", "Leadership"],
+        "apply_link": "https://careers.google.com/apply-associate-pm"
+      },
+      {
+        "title": "Technical Product Manager",
+        "company": "DevTools Company",
+        "location": "San Francisco, CA",
+        "description": "Bridge the gap between technical teams and business stakeholders. Manage technical product roadmap.",
+        "skills": ["Technical Background", "Product Management", "APIs", "Agile", "Communication"],
+        "apply_link": "https://careers.google.com/apply-technical-pm"
+      },
+      {
+        "title": "Product Manager - SaaS",
+        "company": "Cloud Software Co.",
+        "location": "Boston, MA",
+        "description": "Manage SaaS product lifecycle from ideation to retirement. Focus on user retention and growth metrics.",
+        "skills": ["SaaS", "Product Analytics", "Customer Success", "Strategy", "Data Analysis"],
+        "apply_link": "https://careers.google.com/apply-saas-pm"
+      }
+    ],
+    "Other": [
+      {
+        "title": "General Tech Intern",
+        "company": "Tech Solutions",
+        "location": "Remote",
+        "description": "Explore different tech roles and find your passion. Work on various projects across departments.",
+        "skills": ["Python", "JavaScript", "Problem Solving", "Communication", "Teamwork"],
+        "apply_link": "https://careers.google.com/apply-general-intern"
+      },
+      {
+        "title": "Junior Developer",
+        "company": "Software House",
+        "location": "Remote",
+        "description": "Start your tech career with hands-on development experience. Learn from senior developers.",
+        "skills": ["Programming", "Problem Solving", "Git", "Databases", "Web Development"],
+        "apply_link": "https://careers.google.com/apply-junior-dev"
+      }
+    ]
+  }
+}
